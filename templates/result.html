@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+</head>
+<body>
+
+<h1>Song Analysis Result</h1>
+
+<h2>Mood: {{ mood }}</h2>
+
+<p>File: {{ filename }}</p>
+
+<img src="{{ url_for('static',
+filename='waveforms/output.png') }}"
+width="700">
+
+<br><br>
+
+<a href="/upload">Upload Another Song</a>
+
+</body>
+</html>

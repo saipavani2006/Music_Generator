@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Song</title>
+    <link rel="stylesheet"
+href="{{ url_for('static',
+filename='css/style.css') }}">
+</head>
+<body>
+
+<h2>Upload Song</h2>
+
+<form action="/upload"
+      method="POST"
+      enctype="multipart/form-data">
+
+    <input type="file" name="song">
+
+    <button type="submit">
+        Upload
+    </button>
+
+</form>
+
+</body>
+</html>
